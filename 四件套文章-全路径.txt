@@ -1,0 +1,59 @@
+/Users/gaoyuan/Projects/r2-obsidian/r2-四件套/20260621-把一颗IP集成进SoC6种方法/四件套.md
+/Users/gaoyuan/Projects/r2-obsidian/r2-四件套/20260629-提示词工程已死-Loop-Engineering/四件套.md
+/Users/gaoyuan/Projects/r2-obsidian/r2-四件套/20260629-万字综述-Prompt到Loop进化/四件套.md
+/Users/gaoyuan/Projects/r2-obsidian/r2-四件套/20260629-Claude-Code-loop实操教程/四件套.md
+/Users/gaoyuan/Projects/r2-obsidian/r2-四件套/20260629-Loop-Engineering实操手册/四件套.md
+/Users/gaoyuan/Projects/r2-obsidian/r2-四件套/20260710-Ralph-Loop创造者-300行Cursor暴论/四件套.md
+/Users/gaoyuan/Projects/r2-obsidian/r2-note-2604-4/74-overview_extract4件套.md
+/Users/gaoyuan/Projects/r2-obsidian/r2-note-2604-4/79-execspec_extract4件套.md
+/Users/gaoyuan/Projects/r2-obsidian/r2-note-2604-4/88-verismart789-4件套.md
+/Users/gaoyuan/Projects/r2-obsidian/r2-note-2604-4/89-harness45678-4件套.md
+/Users/gaoyuan/Projects/r2-obsidian/r2-note-2604-4/90-overviewall-四件套.md
+/Users/gaoyuan/Projects/r2-obsidian/r2-note-2604-5/34-企业级项目AI上下文的三层架构设计-4件套.md
+/Users/gaoyuan/Projects/r2-obsidian/r2-note-2604-5/40-从第一性原理思考 Agentic Engineering4件套.md
+/Users/gaoyuan/Projects/r2-obsidian/r2-note-2604-5/43-！！！！超级并行四件套提取方法.md
+/Users/gaoyuan/Projects/r2-obsidian/r2-note-2604-6/21-03号文件-4件套-最小可行Harness四文件与Ralph Loop.md
+/Users/gaoyuan/Projects/r2-obsidian/r2-note-2604-6/22-Agent 的设计与 PI Agents 哲学-4件套.md
+/Users/gaoyuan/Projects/r2-obsidian/r2-note-2604-7/69！！！！陈晶12800线下课程 — 4件套提取报告.md
+/Users/gaoyuan/Projects/r2-obsidian/r2-note-2604-7/70陈晶12800线下课程 — 4件套提取报告1.md
+/Users/gaoyuan/Projects/r2-obsidian/r2-note-2604-7/71陈晶12800线下课程 — 4件套提取报告2.md
+/Users/gaoyuan/Projects/r2-obsidian/r2-note-2604-7/74Andrej Karpathy 4件套提取.md
+/Users/gaoyuan/Projects/r2-obsidian/r2-note-2604-7/75Andrej Karpathy 深度4件套提取报告.md
+/Users/gaoyuan/Projects/r2-obsidian/r2-note-2604-7/76Andrej Karpathy 深度4件套提取报告2.md
+/Users/gaoyuan/Projects/r2-obsidian/r2-note-2605-1/22麒芯说AI自媒体矩阵 — 10篇文章4件套总汇总.md
+/Users/gaoyuan/Projects/r2-obsidian/r2-note-2605-1/23麒芯说AI · 内容矩阵4件套提取报告.md
+/Users/gaoyuan/Projects/r2-obsidian/r2-note-2605-1/24麒芯说AI4件套深度提取报告.md
+/Users/gaoyuan/Projects/r2-obsidian/r2-note-2605-1/42算法类模块验证方法 4件套提取.md
+/Users/gaoyuan/Projects/r2-obsidian/r2-note-2605-1/54瞎聊IC验证系列 —— 4件套提取.md
+/Users/gaoyuan/Projects/r2-obsidian/r2-note-2605-1/55IC验证系列文章4件套提取合集-合集.md
+/Users/gaoyuan/Projects/r2-obsidian/r2-note-2605-3-WY/156OpenAI、Google、Anthropic 组建 FDE 军团，企业 AI 落地最后一公里之战打响-四件套.md
+/Users/gaoyuan/Projects/r2-obsidian/r2-note-2605-3-WY/167-陈晶直播 商业模式一抄就死四件套.md
+/Users/gaoyuan/Projects/r2-obsidian/r2-note-2605-3-WY/168OPC四件套.md
+/Users/gaoyuan/Projects/r2-obsidian/r2-note-2605-3-WY/170华为“韬(τ)定律”论文全文四件套.md
+/Users/gaoyuan/Projects/r2-obsidian/r2-note-2605-3-WY/232 claude code codex 四件套.md
+/Users/gaoyuan/Projects/r2-obsidian/r2-note-2605-3-WY/234！！！！claude code codex 四件套.md
+/Users/gaoyuan/Projects/r2-obsidian/r2-note-2605-3-WY/237Anthropic_Dynamic_Workflows_四件套提取.md
+/Users/gaoyuan/Projects/r2-obsidian/r2-note-2605-3-WY/380-Skills-4件套-提取结果.md
+/Users/gaoyuan/Projects/r2-obsidian/r2-note-2605-3-WY/434-418-425 四件套批量提取汇总.md
+/Users/gaoyuan/Projects/r2-obsidian/r2-note-2605-3-WY/437Anthropic 工具是 Agent 的感官——四件套.md
+/Users/gaoyuan/Projects/r2-obsidian/r2-note-2605-3-WY/438-8 篇文章四件套提取汇总.md
+/Users/gaoyuan/Projects/r2-obsidian/r2-note-2605-3-WY/439-418-425 四件套批量合集 — 8 篇文章并行 Agent 提取结果-合集.md
+/Users/gaoyuan/Projects/r2-obsidian/r2-note-2605-3-WY/440-418-425 四件套金句.md
+/Users/gaoyuan/Projects/r2-obsidian/r2-note-2605-3-WY/441-418-425 四件套-痛点.md
+/Users/gaoyuan/Projects/r2-obsidian/r2-note-2605-3-WY/508Skill的IP属性与便利贴属性——矛盾张力的30维收敛分析 1 1 2-四件套 1 1.md
+/Users/gaoyuan/Projects/r2-obsidian/r2-note-2605-3-WY/508Skill的IP属性与便利贴属性——矛盾张力的30维收敛分析 1 1 2-四件套 1 2-C2P因果链.md
+/Users/gaoyuan/Projects/r2-obsidian/r2-note-2605-3-WY/508Skill的IP属性与便利贴属性——矛盾张力的30维收敛分析 1 1 2-四件套 1.md
+/Users/gaoyuan/Projects/r2-obsidian/r2-note-2605-3-WY/508Skill的IP属性与便利贴属性——矛盾张力的30维收敛分析 1 1 2-四件套.md
+/Users/gaoyuan/Projects/r2-obsidian/r2-note-2605-3-WY/511知道世界上最会赚钱的金融机构现在怎么看AI 四件套AIOS.md
+/Users/gaoyuan/Projects/r2-obsidian/r2-note-2605-3-WY/524小米大模型负责人罗福莉：AI范式已经剧烈改变四件套.md
+/Users/gaoyuan/Projects/r2-obsidian/r2-note-2605-3-WY/648！！！！如何组织和传播课程大纲 4-L2-内核四件套.md
+/Users/gaoyuan/Projects/r2-obsidian/r2-note-2605-3-WY/689-主题5-循环工程与持续进化：AIOS 不是做一次任务，而是让系统学会下一次 0 5四件套循环工程.md
+/Users/gaoyuan/Projects/r2-obsidian/r2-note-2605-3-WY/689-r2-learning-四件套-终稿.md
+/Users/gaoyuan/Projects/r2-obsidian/r2-note-2605-3-WY/704-曾鸣- AIOS组织 1-四件套.md
+/Users/gaoyuan/Projects/r2-obsidian/r2-note-2605-3-WY/758-Agent Swarm能力 1-循环工程 1-四件套.md
+/Users/gaoyuan/Projects/r2-obsidian/r2-note-2605-3-WY/797-验证计划-5篇论文四件套提取完成.md
+/Users/gaoyuan/Projects/r2-obsidian/r2-note-2605-3-WY/87写给 RISC-V Core 验证工程师的 Context-First 协同工作法 四件套.md
+/Users/gaoyuan/Projects/r2-obsidian/r2-note-2605-3-WY/89一套让编码智能体自主编写和调试 CUDA 算子的技能体系 四件套.md
+/Users/gaoyuan/Projects/r2-obsidian/r2-note-2605-3-WY/924件套.md
+/Users/gaoyuan/Projects/r2-obsidian/r2-note-2605-3-WY/articles/260615-AI补模型-EDA的新成本账-四件套.md
+/Users/gaoyuan/Projects/r2-obsidian/R2小鹅通/6海报最终4件套交付物.md
